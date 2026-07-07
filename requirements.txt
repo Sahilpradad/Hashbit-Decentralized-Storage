@@ -1,0 +1,9 @@
+PyQt5
+web3
+pycryptodome
+eciespy
+coincurve
+ipfshttpclient
+eth-account
+eth-utils
+requests
